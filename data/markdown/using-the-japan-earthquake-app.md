@@ -1,3 +1,13 @@
+* [What You'll Need](#WhatYouNeed)
+* [Creating a Japan Earthquake App](#CreateanApp)
+* [Deploying a Japan Earthquake App](#Deploying)
+
+If you're in Japan, it can be helpful to be alerted of earthquakes so you'll know to be prepared. Our new Japan Earthquake app pulls the latest data from the Japan Meteorological Agency (JMA) and gives you the latest alerts directly to your screens.
+
+Here's how to set it up.
+
+---
+
 ## What You'll Need
 
 * An OptiSigns account - [**Pro Plus Plan or higher**](https://www.optisigns.com/pricing)

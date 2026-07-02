@@ -1,3 +1,45 @@
+OptiSigns supports a wide range of files for playback. Follow **[this guide](https://support.optisigns.com/hc/en-us/articles/360016247974)** if you need to know how to upload files. All supported files are:
+
+**All common images files:**
+
+* JPG
+* PNG
+* BMP
+* GIF
+
+**Video:**
+
+* MP4
+
+|  |
+| --- |
+| **NOTE** |
+| We recommend our users convert video files to MP4 before uploading. |
+
+**Video Codec:**
+
+* H264
+
+|  |
+| --- |
+| **NOTE** |
+| Additional video codecs may be supported depending on your hardware used. However, for ease of use, we recommend videos be encoded in H264 in MP4 format. See our article on re-encoding for instructions:   * [How to Re-Encode Video Files for Better Compatibility on Devices](https://support.optisigns.com/hc/en-us/articles/360042143753-How-to-re-encode-video-files-for-better-compatibility-on-your-devices) |
+
+**Document:**
+
+* PDF
+* DOC
+* DOCX
+* PPT
+* PPTX
+* XLS
+* XLSX
+* All OpenOffice file types.
+
+We also have a number of apps supporting Google Docs, Sheets, Slides, YouTube, Instagram, Twitter, other web and online media streaming contents.
+
+Learn more about apps [here](https://www.optisigns.com/apps).
+
 ### Are there file size limitations?
 
 Yes. They depend on hardware and various other factors.

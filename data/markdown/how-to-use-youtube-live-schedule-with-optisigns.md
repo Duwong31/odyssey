@@ -1,3 +1,16 @@
+A real world scenario would be:
+
+A church has scheduled a video to go live on Sunday morning at 9 o'clock through YouTube Live. If the main hall is filled, the church has overflow rooms with televisions, screens for signage, and presentations. You can use the OptiSigns YouTube Live schedule feature to schedule a live session to broadcast in the overflow rooms every Sunday 9AM automatically.
+
+Putting YouTube Live Schedule on your digital signs screens is easy with OptiSigns.  
+You just need to copy the YouTube channel link and paste in the YouTube Live Schedule app and select the schedule.  
+**Note: To use the app, Youtube Channel URL is required. The format is like below**
+
+**https://www.youtube.com/channel/Your-Channel-Id**  
+**To get your channel Id, go to the about page of your channel, click on share channel and copy channel Id.**
+
+**![](https://support.optisigns.com/hc/article_attachments/29017347776531)**
+
 ## 
 
 |  |

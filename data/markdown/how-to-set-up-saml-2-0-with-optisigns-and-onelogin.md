@@ -1,3 +1,7 @@
+With Pro Plus and Enterprise plan, you can configure SAML 2.0 with OptiSigns via OneLogin.
+
+OneLogin will be acting as the IDP (Identify Provider), and OptiSigns will be working as the SP(Service Provider).
+
 ### **Set up OptiSigns & OneLogin:**
 
 **First you need to do some set up in OptiSigns:**

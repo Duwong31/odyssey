@@ -1,3 +1,12 @@
+With the Taggbox Display, you can do these:
+
+* Collect Content From 15+ Social Platforms, like Twitter, Instagram, Facebook, Linkedin ... etc.
+* Customize & Moderate Your Display Wall
+
+You can check [here](https://taggbox.com/) for more info.
+
+In this guide, we will walk you through that how to use the Taggbox Display app with OptiSigns.
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

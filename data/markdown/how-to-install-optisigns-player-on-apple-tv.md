@@ -1,3 +1,16 @@
+Apple TV is one of the most cost efficient ways to get your digital signs going if you're just starting.
+
+Before we get going, a few limitations you should take note.
+
+* Apple does not recommend using Apple TV to play website, so some websites may not display properly or Apple may remove support for displaying website. We do not have control over Apple's roadmap.
+* More than 3-4 zones with heavy websites (like PowerBI dashboard) may result in crashing or freezing.
+
+If you need more features, please consider our **[Pre-Configured Android Stick](https://shop.optisigns.com/products/optisigns-android-stick-player-2)**[.](https://support.optisigns.com/hc/en-us/articles/360016174554)
+
+|  |
+| --- |
+| NOTE: If you are using MDM to manage AppleTV, you can follow [this article](https://support.optisigns.com/hc/en-us/articles/31695220475283-Configuring-Mass-Deployment-with-Jamf-Pro-MDM-on-Apple-Devices) to deploy it. |
+
 ## **To install OptiSigns on Apple TV, there are 2 high level steps:**
 
 1. Install OptiSigns channel/app on your Apple TV

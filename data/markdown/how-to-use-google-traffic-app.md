@@ -1,3 +1,9 @@
+You can use OptiSigns to show Traffic around your locations, this could be helpful for your employees, customers, visitors as they are coming in and out of your location.
+
+Here's an example how it would look.
+
+![mceclip6.png](https://support.optisigns.com/hc/article_attachments/360082037654)
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

@@ -1,3 +1,9 @@
+OptiSigns devices are designed for easy, fast deployment. To support it, OptiSigns Android Sticks can be ordered with pre-configuration. You can order your devices directly through our portal, which will pair it to your account and pre-configure the device with screen name, Wi-Fi, and time zone.  **Please not that pre-configuration is available for US customers only.**
+
+|  |
+| --- |
+| *Note: To learn more about where to buy our devices, please visit* [*here*](https://support.optisigns.com/hc/en-us/articles/32129032857875)*.* |
+
 ## How to Order Devices:
 
 1. **Login** to your account within [**our portal**](https://app.optisigns.com/app/screenManagement).

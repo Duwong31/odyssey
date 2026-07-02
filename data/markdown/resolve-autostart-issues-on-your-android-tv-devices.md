@@ -1,3 +1,7 @@
+Auto Start feature is not working on your devices. The devices give example: Chromecast with Android TV, Mi Stick, HiSense, Sony, and other TV with Android TV
+
+This article guides you on how to resolve the Auto Start feature on your Android device.
+
 ### **Let's jump in and get started:**
 
 Go to Settings > Apps > Special app access > Display over other apps, make sure the OptiSigns app is allowed.

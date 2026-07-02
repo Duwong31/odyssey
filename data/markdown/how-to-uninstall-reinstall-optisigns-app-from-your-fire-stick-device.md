@@ -1,3 +1,7 @@
+Sometimes, if you experiencing issues with OptiSigns app, a common way to fix is to reinstall the app.  
+In this guide, we will walk you through end to end process to uninstall OptiSigns app from your Amazon Fire Stick device.  
+Here is a quick video showing you how to uninstall the reinstall the OptiSigns app on your Fire Stick:
+
 ### How to Uninstall OptiSigns app on Fire Stick
 
 To uninstall OptiSigns app on your Fire Stick, go to Settings > Applications > Manage Installed Applications. Then select OptiSigns app, and select Uninstall. Finally, click Uninstall again when you see the pop-up warning screen.

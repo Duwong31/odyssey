@@ -1,3 +1,9 @@
+Turn idle Cisco Webex Rooms, Boards, and Desks into digital signage. When the device is in Standby, OptiSigns plays your assigned content — images, videos, dashboards, web apps — and clears it instantly the moment a meeting starts.
+
+This guide walks a Webex Full Administrator through the one-time setup at the organization level, and then per-room signage activation.
+
+---
+
 ## What you'll need
 
 * **A Webex account** with the **Full Administrator** role for your organization. Any Webex tier with paired RoomOS devices is supported. (Required to approve OptiSigns in Webex Control Hub — read-only and device-only admins cannot consent.)

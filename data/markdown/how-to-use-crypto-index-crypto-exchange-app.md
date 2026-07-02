@@ -1,3 +1,12 @@
+With OptiSigns you can display up to date information on Cryptocurrency market. We offer 2 apps:
+
+1. Crypto Index: display prices of any major cryptocurrencies (BTC, BTH, ETH, etc.) in term of USD
+2. Crypto Exchange: display prices of Cryptocurrencies in term of another Cryptocurrency. It's commonly used to display exchange of lesser known currencies in term of Bitcoins.
+
+Here's an example of Crypto Index:
+
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/360073355954)
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

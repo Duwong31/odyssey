@@ -1,3 +1,8 @@
+Putting YouTube playlist on your digital signs screens is easy with OptiSigns.  
+You just need to copy the YouTube Playlist Link and paste in the YouTube Playlist app in OptiSigns.
+
+This article will guide you through how to create and use a YouTube Playlist App.
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

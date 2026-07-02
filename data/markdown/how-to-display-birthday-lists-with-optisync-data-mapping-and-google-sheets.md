@@ -1,3 +1,22 @@
+**With OptiSync, you can dynamically map data from various sources such as Google Sheets, Microsoft Excel, HR systems, and more to display employee birthday celebrations on your screens. This article explains how to connect your data source to the Designer app and automatically update birthday celebrants on your screens.**
+
+To set up your birthday list with OptiSync, follow these steps:
+
+1. [Setting up a Birthday List with OptiSync](#Setting)
+   * [Option 1: Create a Repeater from Scratch](#Create)
+   * [Option 2: Full Repeater Template](#Full)
+   * [Option 3: Repeater Component](#Component)
+2. [How to Auto-Update Values](#Auto)
+3. [How to Handle Empty Data Values in a Repeater](#Empty)
+4. [Set Up Auto Sorting in Your Sheet](#AutoSort)
+5. [Push Designs to Screen](#Push)
+
+|  |
+| --- |
+| Note: OptiSync, a dynamic data mapping feature, is exclusive to Pro Plus and above plans. |
+
+---
+
 ## **Setting up a Birthday List with OptiSync**
 
 For an in-depth instructional video on how to dynamically map a birthday list to your screens using OptiSigns, please watch the below guide:

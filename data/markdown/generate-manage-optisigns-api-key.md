@@ -1,3 +1,7 @@
+In order to use the API, you will need first get an API key. To get an API key, you can either use the link below, or click the **API Keys** button in the side menu of account management on the OptiSigns portal.
+
+<https://app.optisigns.com/app/s/apikeys>
+
 ### 
 
 ### Create API Key

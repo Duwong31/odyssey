@@ -1,3 +1,5 @@
+With Pro Plus and Enterprise plan, you can configure SAML 2.0 with OptiSigns via Google Workspace. The Google Workspace will be acting as the IDP (Identify Provider), and OptiSigns will be working as the SP(Service Provider).
+
 ### **Set up OptiSigns & Google Workspace:**
 
 **First you need to do some set up in OptiSigns:**

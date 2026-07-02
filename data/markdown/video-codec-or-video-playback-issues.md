@@ -1,3 +1,12 @@
+There are different codecs that used by videos, such as H264, HEVC, VP9, Mpeg-4, AV1. The support of the codec are dependent on the hardware, when the codec is not supported by the device used for video playback, you may see this error screen like below on OptiSigns. Or it could be simply that the video playback is slow and dropping frames, because it is use software decoding instead of hardware decoding. Similarly, when the video resolution or bit rate is too high for the hardware to handle, you may experience the same issue.
+
+Here are some options you can try to resolve the issue:
+
+* Try a different video player
+* Re-encode the video
+
+![](https://static.wixstatic.com/media/e48f7f_1bfd9d9fa0754778b1981f98e092ebba~mv2.png/v1/fill/w_1920,h_1080,al_c,q_90/e48f7f_1bfd9d9fa0754778b1981f98e092ebba~mv2.webp)
+
 ### **Try a different video player**
 
 To improve the supportability of different codecs, we provided users options to use different video players on different devices.

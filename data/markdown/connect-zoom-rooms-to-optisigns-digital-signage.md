@@ -1,3 +1,9 @@
+Turn idle Zoom Rooms into digital signage. When a Zoom Room is not in a meeting, OptiSigns plays your assigned content — images, videos, dashboards, web apps — between meetings, and clears it the moment a meeting starts.
+
+This guide walks a Zoom Account Owner or Admin through the one-time setup at the account level, and then per-room signage activation.
+
+---
+
 ## What you'll need
 
 * A **Zoom account with the Owner or Admin role** (required to install and authorize the OptiSigns Marketplace app, or to create the Server-to-Server OAuth credentials).

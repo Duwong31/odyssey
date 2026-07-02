@@ -1,3 +1,8 @@
+Sometimes, you would want to set OptiSigns to run if the PC is idle for some time.  
+This is a good use case for Kiosk and Public use computers.
+
+In this guide, we will walk you through end to end process to set OptiSigns app as Screen Saver on Windows.
+
 ### How to Set OptiSigns as Screen Saver on Windows.
 
 First open OptiSigns side menu, click Advanced, and turn on "Screen Saver Mode".

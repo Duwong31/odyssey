@@ -1,3 +1,8 @@
+You can go to Payment Settings to change your billing information. You will be able to change and maintain your billing email, payment method, billing address, and tax ID. To do so, you can simply go to <https://app.optisigns.com/app/s/payment>
+
+or you can find it here:  
+![](https://support.optisigns.com/hc/article_attachments/23155558334099)
+
 #### **Change Billing email**
 
 Expand the Billing Email section, just add the email address and hit the Update Email button. The billing email associated with the account will be updated.  

@@ -1,3 +1,8 @@
+*Airtable* is a platform for building collaborative applications. You can display it on your Digital Signage screen with the OptiSigns.
+
+You can view an example here:  
+![mceclip4.png](https://support.optisigns.com/hc/article_attachments/9392530973331)
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

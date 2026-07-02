@@ -1,3 +1,9 @@
+With OptiSigns Pro Plus and Enterprise plan, you can enhance your branding by mapping your custom domain for OptiSigns Management Portal.
+
+For example: you can map your sub-domain: **login.abcmedia.com** so that your users can log in and use the portal from **login.abcmedia.com** and use the app like the screenshot below.
+
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/1500000517302)
+
 #### **Let's jump in and get started!**
 
 **1) Activate your OptiSigns sub-domain (in this example: abcmedia.optisigns.net):**

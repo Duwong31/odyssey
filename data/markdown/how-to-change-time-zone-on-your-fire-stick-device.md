@@ -1,3 +1,9 @@
+Your schedule doesn't start or end at the same time as your schedule. The issue may be your device's time zone setting. You can check your device's setting.
+
+In this guide, we will walk you through end to end process to change the time zone on your Amazon Fire Stick device.
+
+Let's begin,
+
 ### How to Change Time Zone on your Fire Stick device
 
 To change the time zone on your Fire Stick, go to Settings > Preferences > Time Zone. Then select your time zone location. You are all set.

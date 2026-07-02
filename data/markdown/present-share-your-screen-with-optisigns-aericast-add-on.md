@@ -1,3 +1,12 @@
+In this article, we will guide you on how to present/ share from your laptop to your screen.
+
+On your TVs running OptiSigns, you should see 4 digit presenter codes like below:  
+![](https://support.optisigns.com/hc/article_attachments/14557704816659)  
+Or at the bottom strip:  
+![](https://support.optisigns.com/hc/en-us/article_attachments/14558304494483/57587dcb74a671880199ecea65c2e566f11ddffdd56714dde673d8b07a3d973e.png)
+
+You can click [here](https://support.optisigns.com/hc/en-us/articles/14502723487379) to know how to create the AeriCast Wireless Presentation app
+
 ## **Let's jump in and get started:**
 
 Go to [present.aericast.com](https://present.aericast.com/)(we recommend Chrome or FireFox for best experience).

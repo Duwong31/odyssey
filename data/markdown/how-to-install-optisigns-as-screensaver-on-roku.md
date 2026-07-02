@@ -1,3 +1,21 @@
+Updated Sep 2023. After Roku OS 12.0.0 updates, Roku is enforcing stricter to power management & screensaver.
+
+Roku platform has a lot of restrictions. **In short, if you just need to display static menus or simple slideshows, and don't mind spending sometime setting it up, then it's OK.**
+
+For better compatibility and reliability, we recommend a dedicated player like our [Android Stick Player](https://links.optisigns.com/szzk) or Google ChromeCast, or any [Windows, Mac, Linux](https://www.optisigns.com/download) devices.
+
+**How to install OptiSigns Player on Roku:**
+
+There are 2 ways to install OptiSigns Player on Roku:
+
+* Normal channel/app can play images, videos but cannot autostart
+* [Screensaver](https://support.optisigns.com/hc/en-us/articles/1500002383502) can only play images (Continue to read this article)
+
+First, please update these two settings on your Roku device.
+
+* Settings -> System -> Power -> Auto Power Saving -> uncheck "Reduce power after 15 minutes" and "Turn off after 4 hours"
+* Settings -> Network -> Bandwidth saver -> Off
+
 ### How to set the OptiSigns as Screensaver on Roku
 
 1. Press the **Home** button on your Roku remote.

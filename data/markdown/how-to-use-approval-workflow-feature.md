@@ -1,3 +1,16 @@
+With OptiSigns Pro or Enterprise Plan, you can set up Approval Workflow so that you can have:
+
+1) Contributors in your organization that can create, upload contents, make changes to Playlists
+
+2) Then submit to Admin or Approver to review & approve (email notification available)
+
+3) Once approved, the changes will be applied to your screens immediately
+
+**To demonstrate an example,** we will create 2 users:
+
+* John the Proposer - who will add some content to a playlist and submit for approval
+* Jane the Approver - who will review the changes made by John and approve it
+
 ## **Let's jump in and get started:**
 
 First go to [Account Member page](https://beta.optisigns.com/app/s/account-members) and add John with Content Proposal role and Jane with Content Approval role.

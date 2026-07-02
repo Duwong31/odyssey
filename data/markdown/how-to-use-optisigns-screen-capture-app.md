@@ -1,3 +1,9 @@
+With OptiSigns Screen Capture App, you can capture a screenshot on your Windows PC or Mac and send it to the Digital Signs screen.
+
+This is particularly useful if you have secured Dashboards, Enterprise applications running on Windows, Java, etc. that you want to share on your Digital Signage screens.
+
+Note: Pro Plus or Enterprise Plan is required.
+
 ### Here's high-level steps:
 
 1. Create a Screen Capture asset in your account

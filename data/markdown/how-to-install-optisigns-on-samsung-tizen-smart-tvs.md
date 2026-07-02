@@ -1,3 +1,13 @@
+While OptiSigns app is available on Samsung Tizen app store, we still recommend to use a dedicated player like [OptiSigns Android Player](https://links.optisigns.com/szzk) due to following reasons:
+
+* Samsung Tizen does not allow apps to autostart, include Digital Signage app like OptiSigns, so not really suitable for digital signage unless your team can turn on/off TV every day as part of their schedule
+* Low local storage, usually only a few hundreds MBs available. It's good for streaming Youtube, Netflix, but for Digital Signage you want your content to be downloaded and cached locally to ensure playback even when there’s network interruption and save bandwidths.
+* OptiSigns app are not available on some Samsung TV models and regions
+
+In short, if you want to play small simple playlist with couple of images, videos, weather apps, and don't mind manually launching the app when Samsung TV powered on, you can continue to install OptiSigns app on Samsung TV.
+
+---
+
 ## **Here are the steps to install the OptiSigns app on your Samsung Smart TV:**
 
 |  |

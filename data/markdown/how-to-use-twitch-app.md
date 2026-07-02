@@ -1,3 +1,10 @@
+Twitch have grown to more than just a game streaming platform, you now can find music channels, talk shows, computer programming class, etc. on this platform.
+
+You can put your favorite Twitch channels on Digital Signs with OptiSigns' Twitch app.  
+You can show or hide chat bar with your channel as well. Here's an example how it would look with chat bar on:
+
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/360068823273)
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

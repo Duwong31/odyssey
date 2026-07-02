@@ -1,3 +1,19 @@
+* [What You'll Need](#WhatYouNeed)
+* [Creating a Microsoft Meeting Room App](#Creating)
+  + [(OPTIONAL) Allow Booking](#AllowBooking)
+* [Deploying a Microsoft Meeting Room App](#Deploying)
+* [Frequently Asked Questions](#FAQs)
+
+With OptiSigns you can display Microsoft meeting rooms schedules, see when the room is busy.
+
+(Optionally) **Allow booking**, so user can scan QR Code or touch the screens to book meeting room.
+
+Singe room view screenshot is below, you can view a live example [here](https://social-player.optisigns.com/meeting-calendar/?asset_id=oRuJf4DS9Ng6vSZ57):
+
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/4406259553939)
+
+---
+
 ## What You'll Need
 
 * An OptiSigns account - [**Standard Plan** or higher](https://www.optisigns.com/pricing)

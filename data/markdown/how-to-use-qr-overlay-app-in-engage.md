@@ -1,3 +1,9 @@
+With OptiSigns’s QR Overlay, you can create custom QR codes that overlay your content, allowing you to easily share links, videos, contacts, and much more.
+
+As the content displays, the QR will stay on top at the location you place it in.
+
+This is Free for all users on all plans.
+
 # **Let's jump in and get started:**
 
 First, head over to our Engage section in our OptiSigns portal, or click on the link below:

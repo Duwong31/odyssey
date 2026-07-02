@@ -1,3 +1,7 @@
+If you want to craft visually appealing and professional designs, achieving pixel-perfect layouts and precise element positioning is essential.
+
+In this article, we'll guide you on using coordinates to accurately place and size elements on your canvas.
+
 # **Ready to get started? Then, let's jump in:**
 
 * Go to **Designer** App by going to your Files/Assets page → Apps

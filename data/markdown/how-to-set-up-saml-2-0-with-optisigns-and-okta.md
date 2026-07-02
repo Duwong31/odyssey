@@ -1,3 +1,7 @@
+With Pro Plus and Enterprise plans, you can configure SAML 2.0 with OptiSigns via Okta.
+
+Assuming you already using Okta for identity management. If you have not used Okta, it is the leading identity management platform, you can learn more [here](https://www.okta.com/intro-to-okta/).
+
 ### **Set up OptiSigns & Okta:**
 
 **First, you need to do some setup in OptiSigns:**

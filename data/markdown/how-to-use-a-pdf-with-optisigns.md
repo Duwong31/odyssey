@@ -1,3 +1,9 @@
+There are 3 ways you can use a PDF file:
+
+* Assign it directly to a screen as an asset
+* Put it in a playlist
+* Put it in a schedule
+
 ### If you're using a PDF directly as an asset on the screen:
 
 You'll need to enter a duration (10 pages, if you enter 200s, each page will be 20s)![](/attachments/token/IZoaFRKd7k98GJXJ7VxJtvvd9/?name=inline-118732892.png)​

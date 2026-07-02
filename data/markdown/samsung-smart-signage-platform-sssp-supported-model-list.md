@@ -1,3 +1,9 @@
+Samsung Smart Signage Platform (SSSP) is built into most Samsung professional displays.
+
+The article will show you the list of Samsung Smart Signage Platform (SSSP) models. If your Samsung Smart TV is the Samsung Smart Signage Platform (SSSP) model, you can follow this [article](https://support.optisigns.com/hc/en-us/articles/11116333259283) to set it up.  
+  
+**Note:** The OptiSigns app supports Samsung Tizen 4.0 OS with SSSP6, Tizen 6.5 OS with SSSP10, and TEP Tizen 7.0.
+
 ### TEP Tizen 7.0 -2023/2024-
 
 * **Basic (QBC)  

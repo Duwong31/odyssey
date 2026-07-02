@@ -1,3 +1,5 @@
+This article will address some commons questions around security for Amazon Fire Stick.
+
 ## **Physical Security:**
 
 This is a part that's very easily get overlooked, but it's the easiest for things to go wrong with your devices.

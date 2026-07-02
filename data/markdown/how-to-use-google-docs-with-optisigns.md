@@ -1,3 +1,9 @@
+You can set up Google Docs with OptiSigns so that whenever changes are made on Google Docs it will automatically show up on your screen.
+
+In this guide, we will walk you through the end-to-end process to use Google Docs in OptiSigns.
+
+---
+
 ## How to Create a Google Docs App
 
 **1. Go to our portal: <https://app.optisigns.com/>**

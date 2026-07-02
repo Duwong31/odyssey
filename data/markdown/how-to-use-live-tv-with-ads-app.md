@@ -1,3 +1,16 @@
+|  |
+| --- |
+| **NOTE** |
+| This feature is available to subscribers with an **Engage plan** or above. |
+
+The Live TV with Ads app allows you to pop in ads of your choice on top of on going live TV.
+
+This can help turning your existing Sports Bars, Waiting Room TVs, etc. into revenue generating devices.
+
+Localized, relevant ads like below is proven to increase sales.
+
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/1500008223921)
+
 #### **Before we get started, a few points on how to best use these type of pop in ads:**
 
 * Make your ads visible, but obstructive. While you can place the ads anywhere, it's better to place in the corners (bottom right, top left, etc.) instead of middle of the screen.

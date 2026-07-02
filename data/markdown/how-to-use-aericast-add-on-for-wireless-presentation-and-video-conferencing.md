@@ -1,3 +1,20 @@
+With the AeriCast add-on, you can turn any conference room TV into a digital sign. Aericast also allows user to present from their laptops to those screens without needing cables, dongles or extra hardware.
+
+With a USB webcam, mic and speakers connected to the OptiSigns Windows Player, users can wirelessly link these devices and use them in the video conference.
+
+It's done in three easy steps:
+
+1. Create AeriCast Wireless Presentation app in your "Files/Assets"
+2. Assign it to your screen
+3. Wirelessly mirror your screen from a [laptop](https://support.optisigns.com/hc/en-us/articles/14502378549907) or [iOS/Android phone, tablet](https://support.optisigns.com/hc/en-us/articles/14557706459283), or begin [AeriCast Add-on wireless conferencing](https://support.optisigns.com/hc/en-us/articles/23030445716883/)
+
+**Note:**  
+All customers can use AeriCast add-on with a 14-day free trial.
+
+![aericast add-on trial activation](https://support.optisigns.com/hc/article_attachments/42852986048915)
+
+The trial allows two free licenses of the AeriCast add-on. When the trial is over, each created AeriCast add-on will cost $20 per month.
+
 ## **Let's Get Started:**
 
 When pushed to a screen, the Aericast Screen Share app will appear like this by default:

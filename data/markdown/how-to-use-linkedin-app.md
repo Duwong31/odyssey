@@ -1,3 +1,17 @@
+To use LinkedIn app with any 3rd party app like OptiSigns you will need:
+
+1. Create a Company page if it is not existed. See how to [here](https://business.linkedin.com/marketing-solutions/linkedin-pages).
+2. If your LinkedIn account is not Admin of your Company page, link your account to your Company page by requesting Admin access. See how to [here](https://www.linkedin.com/help/linkedin/answer/17481/request-admin-access-to-a-linkedin-page?lang=en).
+3. Ask your LinkedIn Company page Admin to approve your request by going to Admin tools > Settings > Manage admins, select Role and click on Add admin to finish the requesting.
+
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/4406192461715)![mceclip2.png](https://support.optisigns.com/hc/article_attachments/4406180621971)
+
+After that, you ready to use it with OptiSigns.
+
+Singe view screenshot is below, you can view a live example [here](https://social-player.optisigns.com/linkedin/?asset_id=yjBTTG49Nz9uaurhp):
+
+![mceclip10.png](https://support.optisigns.com/hc/article_attachments/4406207116819)
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

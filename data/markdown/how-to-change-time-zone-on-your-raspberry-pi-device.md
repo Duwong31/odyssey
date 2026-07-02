@@ -1,3 +1,9 @@
+Your schedule doesn't start or end at the same time as your schedule. The issue may be your device's time zone setting. You can check your device's setting.
+
+In this guide, we will walk you through end to end process to change the time zone on your Raspberry Pi device.
+
+Let's begin,
+
 ### How to Change Time Zone on your Raspberry Pi device
 
 To change the time zone on your Raspberry Pi,  go to Preferences > Raspberry Pi Configuration > Localisation > Timezone. Then select your Set Timezone.

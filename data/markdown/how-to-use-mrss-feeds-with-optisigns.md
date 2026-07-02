@@ -1,3 +1,13 @@
+MRSS feeds is a popular way for organization to push out multimedia information. Whether you have a well-know MRSS feeds or one from your local community or company, you can put the feed on big screens TV with OptiSigns.
+
+This article will guide you through how to create and use MRSS app with OptiSigns.
+
+With the OptiSigns MRSS app you can:
+
+* Connect to MRSS URL (we support images, videos, YouTube and Vimeo URLs) - Images, Videos will be downloaded to devices and cache locally, this will improve performance and make content available even when internet is down.
+* Choose the timing, duration of your images/videos/YouTube/Vimeo
+* Choose transition effect between your items
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

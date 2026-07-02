@@ -1,3 +1,20 @@
+|  |
+| --- |
+| **Important:** Designer 2.0 is currently the default option, but you can still go back to Designer 1.0 by clicking the "Use Designer 1.0" button in the top-right corner. |
+|  |
+
+OptiSigns has an extensive library of thousands of templates, covering various industries, along with a user-friendly Designer tool that enables you to create captivating promotions, events, marketing content, and menus within minutes!
+
+Watch this 3min video on Designer 1.0 to learn more:
+
+In this article, we will review the following for Designer 1.0 and 2.0:
+
+1. Access the Designer app (or tool)
+2. Browse for templates in our Template library
+3. Assign your design to a screen or to a playlist
+4. How to add design elements, apps, QR codes, or widgets to your design
+5. How to create your own templates to share with your team
+
 # **Let's jump in and get started:**
 
 ## **Access the Designer app (or tool)**

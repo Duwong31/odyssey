@@ -1,3 +1,7 @@
+With OptiSigns Website Screenshot App, you can capture a screenshot on the URL link and send it to the Digital Signs screen.
+
+This is particularly useful if you have public website page running on any browsers that you want to push to your screens, and your screens sometimes can be offline, or you want to avoid the loading time of the website.
+
 ### **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

@@ -1,3 +1,15 @@
+Amazon recently released their new Gen 2 Fire Sticks that come with many changes including to its hardware and OS. While OptiSigns will run great on these new devices, there is an issue where the auto-start feature will not function properly, likely due to the updated version of Fire OS.
+
+In this guide, we will show you how you can properly enable OptiSigns to auto-start on these new Gen 2 Fire Sticks.
+
+Before we begin, please be sure you have the following ready:
+
+* A computer.
+* Stable internet connection.
+* Ensure that both your computer and your Fire Stick are on the same network.
+* Android SDK Platform Tools installed on your computer.  
+  <https://developer.android.com/tools/releases/platform-tools>
+
 #### **Step 1:**
 
 On your Fire Stick, navigate to the settings then select “My Fire TV” then click on “Developer Options” and ensure that ABD Debugging is enabled.

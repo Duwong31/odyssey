@@ -1,3 +1,17 @@
+* [What You'll Need](#WhatYouNeed)
+* [Creating a Snowflake App](#CreateanApp)
+* [Deploying a Snowflake App](#Deploying)
+* [Frequently Asked Questions](#FAQs)
+
+If you want to display a Snowflake Dashboard, this can be accomplished with the dedicated Snowflake app within OptiSigns. This article will show how to set that up.
+
+|  |
+| --- |
+| **IMPORTANT NOTE** |
+| The Snowflake app only works with ***internal reports*** made using Snowsight, or Streamlit with Snowflake Authentication. Other applications of Snowflake will not work using OptiSigns. |
+
+---
+
 ## What You'll Need
 
 * An OptiSigns account - [**Pro Plus Plan or higher**](https://www.optisigns.com/pricing)

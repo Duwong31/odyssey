@@ -1,3 +1,13 @@
+Making it effortless to share playlists and folders with external users has become a must. Exclusive to our Pro Plus and higher plans, this feature opens the door to a wide array of content contributions, encompassing images, videos, and documents—essential for enhancing collaboration.
+
+Furthermore, there are several compelling use cases for this feature:
+
+* Media advertising companies can collaborate with partner locations such as doctor's offices, streamlining content creation efforts without the need for additional sign-ups or logins.
+* Major retail brands aspire to enable retail locations to enrich shared playlists with localized content.
+* Educational institutions and offices seek a streamlined solution that empowers local administrators to efficiently contribute their own content.
+
+In this article, we'll guide you on how to seamlessly share your playlist and/or folder with external users, making collaboration a breeze.
+
 # **Ready to get started? Then, let's jump in:**
 
 ## **How to Share Your Playlist**

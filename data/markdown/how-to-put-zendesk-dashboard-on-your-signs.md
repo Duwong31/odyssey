@@ -1,3 +1,5 @@
+This article will guide you through how to create and use a Zendesk App.
+
 ## Let's jump in and get started:
 
  Go to App screen and select Zendesk:

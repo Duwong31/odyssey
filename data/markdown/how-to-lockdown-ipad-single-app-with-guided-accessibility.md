@@ -1,3 +1,9 @@
+This article will guide you on how to activate the kiosk mode on your iPad for a specific application.
+
+This can be particularly beneficial if you intend to use the OptiSigns software as a kiosk device, ensuring that the OptiSigns application remains open and cannot be exited without authorization.
+
+Here is a general video on limiting an iPhone or iPad to one app with Guided Access:
+
 ## Lockdown app on iPad Settings
 
 Go to **Settings**, select **Accessibility**, then **Guided Access**

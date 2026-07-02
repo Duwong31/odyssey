@@ -1,3 +1,5 @@
+Take control of your files, assets, and folders by personalizing their thumbnails. By adding your personal touch to thumbnails, you can enhance your browsing experience, effortlessly spot and distinguish specific items, and uphold a polished and cohesive visual identity.
+
 ## **Let's jump in and get started:**
 
 #### **1) Go to Files/Assets page**

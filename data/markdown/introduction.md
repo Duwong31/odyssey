@@ -1,3 +1,5 @@
+The OptiSigns API is organized around GraphQL. GraphQL is a query language for API, it provides a complete and understandable description of the data in API, gives clients the power to ask for exactly what they need and nothing more, makes it easier to evolve APIs over time, and enables powerful developer tools.
+
 ### Why GraphQL
 
 #### Only one API endpoint

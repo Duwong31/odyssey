@@ -1,3 +1,7 @@
+You can broadcast your live events with livestream.com to your OptiSigns digital signs screens.
+
+With livestream.com you can even create your event ahead of time, then schedule it to play with OptiSigns.
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

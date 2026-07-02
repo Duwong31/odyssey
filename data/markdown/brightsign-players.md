@@ -1,3 +1,7 @@
+BrightSign is the leader in commercial grade digital signage players, which is known for its reliability. OptiSigns provides full support on BrightSign player, however we do recommend using the HD, XD, and XT product lines for better performance.
+
+It is very easy to setup OptiSigns on BrightSign players. There are 2 ways you can set it up. You can set it up in standalone mode, or you can set it up on BSN.cloud.
+
 ## Option 1: Setup with BSN.cloud
 
 **1) Download BrightAuthor**

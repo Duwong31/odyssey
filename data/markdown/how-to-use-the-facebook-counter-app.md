@@ -1,3 +1,12 @@
+* [What You'll Need](#WhatYouNeed)
+* [Setting Up a Facebook Counter App](#SettingUp)
+* [Deploying a Facebook Counter App](#Deploying)
+
+This article will guide you through how to create and use Facebook Counter app.  
+You can select what type (Like or Follower) you want to display.
+
+---
+
 ## What You'll Need
 
 * An OptiSigns account - [**Free Plan or higher**](https://www.optisigns.com/pricing)

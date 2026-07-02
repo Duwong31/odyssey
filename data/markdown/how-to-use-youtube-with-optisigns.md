@@ -1,3 +1,6 @@
+Putting YouTube video on your digital signs screens is easy with OptiSigns.  
+You just need to copy the YouTube Link and paste in the YouTube app in OptiSigns.
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

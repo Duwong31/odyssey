@@ -1,3 +1,11 @@
+With OptiSigns, you can display up to date currency exchange rate on your digital signs.
+
+Data is updated every 15 min.
+
+Here's an example:
+
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/360073357234)
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

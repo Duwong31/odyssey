@@ -1,3 +1,7 @@
+With Pro Plus and Enterprise plans, you can configure SAML 2.0 with OptiSigns via OneLogin using Shibboleth. Shibboleth is based on SAML, the setup of the authentication using the Shibboleth connector on OneLogin will be similar to the normal SAML connector.
+
+OneLogin will be acting as the IDP (Identity Provider), and OptiSigns will be working as the SP(Service Provider).
+
 ### **Set up OptiSigns & OneLogin:**
 
 **First, you need to do some setup in OptiSigns:**

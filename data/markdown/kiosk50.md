@@ -1,3 +1,5 @@
+![](https://support.optisigns.com/hc/article_attachments/46299797296787)
+
 ### This guide will walk you through setting up the OptiKiosk 50 Digital Signage Display Kiosk and getting started with OptiSigns.
 
 * [What's in the Box](#WhatsintheBox)

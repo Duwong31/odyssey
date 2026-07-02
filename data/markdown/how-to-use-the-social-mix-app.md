@@ -1,3 +1,14 @@
+The Social Mix app allows you to mix your posts from Instagram, Facebook, Twitter in a single social wall.
+
+This article will guide you through how to create and use the Social Mix app.
+
+The below is an example of what to expect using this app.  
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/4403282559635)
+
+Or slide by slide view of social posts.
+
+![](https://support.optisigns.com/hc/article_attachments/26482818353171)
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

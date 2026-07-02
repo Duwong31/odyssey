@@ -28,29 +28,9 @@ class MarkdownConverter:
 
     def clean_markdown(self, markdown: str) -> str:
         """
-        Remove navigation, footer, and clean up markdown.
+        Clean markdown while preserving article content.
         """
 
-        lines = markdown.splitlines()
-        cleaned = []
-
-        skip_toc = True
-
-        for line in lines:
-            stripped = line.strip()
-
-            # Skip table of contents at beginning
-            if skip_toc:
-                if stripped.startswith("#"):
-                    skip_toc = False
-                else:
-                    continue
-
-            cleaned.append(line)
-
-        markdown = "\n".join(cleaned)
-
-        # Delete Footer begin with That's all
         markdown = re.sub(
             r"\n#{1,6}\s+\*{0,2}That's all!?[\s\S]*$",
             "",
@@ -58,7 +38,6 @@ class MarkdownConverter:
             flags=re.IGNORECASE,
         )
 
-        # Remove excessive blank lines
         markdown = re.sub(r"\n{3,}", "\n\n", markdown)
 
         return markdown.strip()

@@ -1,3 +1,21 @@
+|  |
+| --- |
+| **NOTE** |
+| In order to use Instagram on OptiSigns, you cannot use any Personal Accounts. They must be Business Accounts. This is a policy of Meta. |
+
+This article will guide you through how to create and use Instagram Wall app.  
+Instagram app will display your Instagram Profile on the screens. If you would like to display other public Instagram profile or Hashtag, you will need to use Instagram Business app (this is Facebook's policy, and you can create [Instagram Business/Creator](https://help.instagram.com/502981923235522?helpref=related) account for free).
+
+You can create Instagram Wall with Single or Wall view.
+
+Singe view screenshot is below, you can view a live example [here](https://social-player.optisigns.com/instagram/?asset_id=0csdimtv6c6p2blg8):
+
+![](https://support.optisigns.com/hc/article_attachments/360023842654)
+
+Wall view screenshot is below, you can view a live example [here](https://social-player.optisigns.com/instagram/?asset_id=ry2oyv3hqui83njer):
+
+![](https://support.optisigns.com/hc/article_attachments/360024803353)
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

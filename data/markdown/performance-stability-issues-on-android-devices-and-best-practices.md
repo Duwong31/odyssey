@@ -1,3 +1,17 @@
+Android devices are devices such as Smart TV with Android TV, Google ChromeCast,  Amazon Fire TV, FireSticks devices and OptiSigns Android Sticks are good options for regular digital signage uses. It is low cost, small form factor or built-in TVs hence can be installed easily without drilling holes, and the Android system is user friendly too.
+
+However, these devices are not powerful devices, generally with 1-2GB of RAM, and Android TV is mainly designed to run streaming contents at full screen for a few hours a day, if you are playing heavy contents for extended time, you may experience performance and stability issues.
+
+Heavy content is usually when your screen has **more than 3 SplitScreen zones** with each zone playing content heavy contents such as:
+
+* Videos
+* Youtube, Vimeo or other streaming videos
+* Website content (yes, modern website are quite heavy, just check how much memory your Chrome browser is consuming)
+* Dashboards (PowerBI, Lookers, etc.)
+* App such as Social Media, News feeds, etc.
+
+Typical performance issues can be that the media may be lagging or sometimes the screen may freeze. If you are also leaving the devices powered on all the time and running 24x7 with those heavy contents, it may eventually lead to Android system crash, hence a factory reset is required to get it back running.
+
 ## Best Practice
 
 To make your Android TV devices running stable and smooth, we recommend you follow the suggested best practice below.

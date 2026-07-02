@@ -1,3 +1,5 @@
+Here’s a simple guide to help you use SEPA and iDEAL for the EUR Currency payment methods when creating or upgrading your subscription.
+
 #### **About the Payment Methods**
 
 * **SEPA (Single Euro Payments Area):** Simplifies euro-denominated payments across participating EU countries.

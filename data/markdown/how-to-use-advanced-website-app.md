@@ -1,3 +1,10 @@
+Sometimes you have requirement to show a certain website and have it scroll or zoom in a certain way.  
+Advanced Website App is the solution for that, it will allow you to:
+
+* Set the app to scroll down & up the web page, or just scroll to a certain location
+* Set scrolling speed
+* Set the app to zoom in/out
+
 ## Let's jump in and get started:
 
  Go to File/Assets -> App, search and select Advanced Website App:

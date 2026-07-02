@@ -1,3 +1,13 @@
+|  |
+| --- |
+| **Important Note (8/21/24):** MustHaveMenus has updated to a monthly/annual service and customers must now sign up for their Pro plan to have the ability to share links anywhere.  You can either utilize our free-to-use templates and POS integration, or upgrade your MustHaveMenus account to the necessary plan for this feature to properly work. |
+
+With the MustHaveMenus, you can create your menu board for your digital signage screen.
+
+You can check [here](https://www.musthavemenus.com/) for more info.
+
+In this guide, we will walk you through that how to use the MustHaveMenus app with OptiSigns.
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

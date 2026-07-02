@@ -1,3 +1,7 @@
+Sometimes, if you experiencing a black screen with the OptiSigns app, this maybe because you need to allow permission for OptiSigns app to write to local storage of your Amazon Fire Stick. (If OptiSigns cannot write to local storage, it cannot download files, images, videos, etc to play).
+
+In this guide, we will walk you through end to end process to allow the OptiSigns app to have access to local storage on your device.
+
 ### How to allow the OptiSign app to access local storage on a Fire Stick
 
 Go to Settings > Applications > Manage Installed Applications. Then select OptiSigns app, and select Permissions. Make it to ALLOW.

@@ -1,3 +1,14 @@
+|  |
+| --- |
+| **Important Note (7/3):** We have recently disabled our Content Rotation App, and we highly recommend using our similar[**Sub-playlist Control feature,**](https://support.optisigns.com/hc/en-us/articles/22474034993043) available in our Pro-Plus and above plans. |
+
+Content Rotation App will allow you to mix content between 2 or more playlists and ensure a distribution of screen time for each playlists.
+
+A real world scenario would be: there are 2 Departments each maintain a playlist: Department A and Department B.  
+As Admin, you want both to have 50% of screen time each (i.e. ensure 1 department do not make long content, video and consume all the screen time).
+
+With Content Rotation app, you can
+
 ## **Let's jump in and get started:**
 
 First, you will need to have two or more playlists. For more information on how to do that, click [here](https://support.optisigns.com/hc/en-us/articles/28295104605843).

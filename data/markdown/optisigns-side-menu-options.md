@@ -1,3 +1,14 @@
+* [OptiSigns Devices](#OptiSigns)
+  + [OptiStick Player Side Menu](#AndroidStick)
+* [Other Devices](#Other)
+  + [Amazon FireStick, Amazon Digital Signage Player, and Other Android Devices](#NonOptiSigns)
+  + [Windows, MacOS, Raspberry Pi](#WindowsMacOSRaspberryPi)
+  + [ChromeOS](#ChromeOS)
+
+In this guide, we will walk you through OptiSigns side menu settings mean on your devices.
+
+---
+
 ## OptiSigns Devices
 
 This covers the side menu for various OptiSigns devices.

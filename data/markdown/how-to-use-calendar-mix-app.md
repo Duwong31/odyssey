@@ -1,3 +1,7 @@
+This app is similar to [Microsoft Calendar app](https://support.optisigns.com/hc/en-us/articles/360036250853) or [Google Calendar app](https://support.optisigns.com/hc/en-us/articles/360019517953), but it gives you option to mix multiple calendars into 1 app, you can even mix multiple Google Calendar together with multiple Microsoft Calendar.
+
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/4408420138515)
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

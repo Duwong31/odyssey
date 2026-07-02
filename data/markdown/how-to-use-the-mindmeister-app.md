@@ -1,3 +1,7 @@
+Mind map is highly visual, engaging way to organize & communicate your thoughts, create it with MindMeister and share on your Digital Signs.
+
+You can create Mind Meister app with OptiSigns.
+
 ### **Let's jump in and get started:**
 
 Go to Files/Assets, Click on "App" and add MindMeister to your Account.

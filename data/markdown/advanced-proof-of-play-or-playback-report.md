@@ -1,3 +1,33 @@
+With OptiSigns you can enable tracking of playback of your contents.
+
+When Proof-of-play Report is enabled, the screen will report the starting and ending timestamp of each asset it played.
+
+You can also include Assets Tags and Screens Tags that will allow you to create complex aggregated reports.
+
+|  |
+| --- |
+| This feature is available for **Pro-Plus** or above subscription plans. |
+
+**Feature summary:**
+
+* Track starting, ending timestamp of each assets played
+* Data can be collected real-time or by upload interval (useful for cases where you have devices with limited internet, and only do a "drive-by" once a week/month to collect data)
+* Slide & dice report in your admin portal: <https://app.optisigns.com/app/playbackReport>
+* Reports can be filtered, saved and scheduled to email to any email addresses
+* Raw data can be exported for your custom reporting
+
+Here's an example of how the Playback Report look:
+
+![mceclip2.png](https://support.optisigns.com/hc/article_attachments/360097337234)
+
+Here are the high level steps to set up and use Proof of Play report.
+
+1. Setup: Enable Proof of Play feature on your account
+2. Setup: (Optional) Setting Tags to your Screens, Assets (This is not required, but will help you filter for your data)
+3. Using Report: Slide & dice your data
+4. Using Report: Save & Schedule reports to be emailed out
+5. Export Data: Schedule data export & download data
+
 ## **Let's jump in and get started:**
 
 **1. Setup: Enable Proof of Play feature on your account:**

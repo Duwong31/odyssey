@@ -1,3 +1,11 @@
+There are many cost effective Android Boxes or Sticks on the market, such as Xiaomi boxes, sticks, Onn TV box, Mecool, etc.
+
+In general, we recommend using [OptiSigns Android Player](https://links.optisigns.com/szzk) as it's optimized for OptiSigns app performance and stability.
+
+If you're not in the region where OptiSigns Players are available, we recommend Google Chromecast.
+
+There are many Android boxes on the market and their quality varies, software, system updates also varies, so please test before you use. Note that if manufacturers push updates, you may need to test it again in the future.
+
 ## **Here are the high-level steps:**
 
 1) Download & Set up OptiSigns Digital Signage App in your Android Stick.  

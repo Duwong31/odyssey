@@ -1,3 +1,7 @@
+AeriCast Meet is a new feature included in the AeriCast add-on. It allows users to wirelessly connect to the conference room webcam, microphone and speakers, and join various video conference platforms, such as Zoom, MS Teams, Google Meet, Webex and more. AeriCast Meet also supports wide range of the conference room webcam, microphone and speaker devices, and is a perfect solution to fit your current and future conference room setup and needs.
+
+Here is the detailed information to setup your AeriCast Meet solution:
+
 # Requirements
 
 * Upgraded AeriCast add-on license

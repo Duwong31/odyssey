@@ -1,3 +1,10 @@
+World Clock App allow you to show up to 6 clocks of different cities, locations on your screen.  
+Below is an example:
+
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/360057588553)
+
+![mceclip1.png](https://support.optisigns.com/hc/article_attachments/360057588593)
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

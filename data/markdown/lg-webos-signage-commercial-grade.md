@@ -1,3 +1,9 @@
+LG is one of the world leader in manufacturing commercial grade TV screens that are used in hotels, restaurants, retails and other environment.
+
+OptiSigns does support LG WebOS Signage, all apps, features are supported, include offline playback and auto update of OptiSigns app on LG WebOS Signage devices.
+
+Please note that this article is for installing OptiSigns on LG WebOS Signage devices only, the screens should be marked as "LG Digital Signage". For the normal consumer TV with LG WebOS, please use the [normal webplayer](https://www.optisigns.com/post/how-to-use-optisigns-with-browser).
+
 #### **The installation process is easy, you have 2 options:**
 
 1) Installation from a USB drive: this is the easiest as you don't need to use remote to type in a URL, and it's useful if you have a lot of TVs to set up, you can use the same USB to set them up quickly.  

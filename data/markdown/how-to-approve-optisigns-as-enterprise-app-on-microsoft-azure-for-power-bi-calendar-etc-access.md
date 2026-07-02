@@ -1,3 +1,13 @@
+With OptiSigns, you can use Power BI, Microsoft Outlook Calendar, OneDrive app to integrate your Dashboard, calendar or content from your OneDrive on to your digital signage screens.
+
+In this article we will cover:
+
+1) OptiSigns User/Admin: How to send request approval for OptiSigns to access your Power BI, Calendar, etc.
+
+2) Microsoft Azure Admin: How to approve the request.
+
+Let's dive in.
+
 #### **1) OptiSigns User/Admin: How to send request approval for OptiSigns to access your Power BI, Calendar, etc.**
 
 If you are using a work account from your organization, sometimes, your organization's Admin have set security workflow so that apps like OptiSigns will need to be reviewed by your  Microsoft Azure Admin before granting access to your organization resources (like Power BI, Calendar, OneDrive).

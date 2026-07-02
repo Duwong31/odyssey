@@ -1,3 +1,12 @@
+When managing multiple screens with OptiSigns, you have two primary methods to push your content to the screens. Below is a detailed guide to help you choose the best method and execute it effectively.
+
+* [Method 1: Edit Screen and Assign Content](#1)
+* [Method 2: "Push to Screens" Button](#2)
+
+Let's get started!
+
+---
+
 ## Method 1: Edit screen and assign the content
 
 This method is more suitable if you are assigning content on specific screens and you want it to go live immediately. You can also select a list of screens and do a group edit.

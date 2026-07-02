@@ -1,3 +1,12 @@
+The digital signage use case for enterprise user is complex. There may be needs to integrate with various systems and have those systems to initiate a process to send data and control the screen.Or in some cases, there may be a need even to build a custom single purpose app used to operate the screens. OptiSigns Enterprise App is specifically designed for these types of real-time enterprise data integrations. With OptiSigns Enterprise app, you can easily achieve:
+
+* Load a custom-designed page on the screen as needed and have data points integrated with any applications that need to control the screen.
+* Embed and build the integration with your enterprise applications and allow you to send freeform data to the screens.
+* Develop your own single purpose application to manage the screens and assets with all the APIs that are available with the framework.
+
+OptiSigns Enterprise app is a framework and pre-built template to help enterprise customers easily build integration with their enterprise applications that need to send data to the screen and control the screen. It can be used in various cases, for example, you can use it to send customer specific communications from your CS system to your customers. In this guide, we will walk you through how to use the OptiSigns Enterprise app with the example below.  
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/13440210713235)
+
 ### **How to use OptiSigns Enterprise App:**
 
 OptiSigns Enterprise App is more than a framework, it also contains templates to help you with the development and deployment. There are mainly 3 steps to get Enterprise App setup and working properly.

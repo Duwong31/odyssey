@@ -1,3 +1,7 @@
+It can be useful to split up your screens with part of Live TV, HDMI in, and part display of other information.
+
+![mceclip3.png](https://support.optisigns.com/hc/article_attachments/360100856774)
+
 ## What You'll Need
 
 * An OptiSigns **[Standard plan or higher](https://www.optisigns.com/pricing).**

@@ -1,3 +1,14 @@
+Smartsheet is a popular SaaS platform for project & work management.
+
+With OptiSigns, you can easily display your Smartsheet reports, dashboards on the screen.
+
+|  |
+| --- |
+| **NOTE** |
+| This app is for displaying shared Smartsheet reports requiring authentication. If your report is published on Smartsheet, it will have a published HTML URL. You can use this URL with our Website or Advanced Website app to display the report. |
+
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/8400032137875)
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

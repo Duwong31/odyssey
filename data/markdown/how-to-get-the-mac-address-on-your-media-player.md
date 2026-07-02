@@ -1,3 +1,12 @@
+If your IT team is looking for the MAC address on your media player, you can follow this article to get the MAC Address on your devices.
+
+In this article, we will guide you on how to get the MAC Address on these devices.
+
+* OptiSigns Android Stick
+* Fire Stick
+* Raspberry Pi
+* Windows
+
 ### 1) How to get the MAC Address on the OptiSigns Android Stick
 
 1. Go to the Android Home Page > Settings

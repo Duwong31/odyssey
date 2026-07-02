@@ -1,3 +1,15 @@
+* [When to Use Live and Expire](#WhentoUse)
+* [Setting Up Live and Expire](#SettingUp)
+* [Playlist and Schedule Behavior](#PlaylistandSchedule)
+
+If your organization needs to set an asset to be shown on your screen at a specific date and time or for a period of time, the **Live** **and Expire** feature may be of interest to you.
+
+When Live and Expire is set up on an asset, that asset will only be shown during the period of time defined as live. When it is out of the defined live period, the asset will be skipped during content playback. You can also set it to repeat as well. These assets can be pushed directly to your screens, or put in any Playlist or Schedule and they will behave the same.
+
+Let's get started.
+
+---
+
 ## **When to Use Live and Expire**
 
 Live and Expire are extremely useful for setting up promotions or content in advance, and time-gating that same content to go away after a certain period of time.

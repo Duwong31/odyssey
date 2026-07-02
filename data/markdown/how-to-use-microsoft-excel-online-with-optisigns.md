@@ -1,3 +1,23 @@
+Microsoft Excel is a very popular ways to create and share your spreadsheet. You can also use it on your Digital Signage screen.
+
+There are 2 ways to use Excel with OptiSigns:
+
+1) Upload the XLSX file, and OptiSigns will convert and display on your screen (pros: can play offline, just upload files, cons: when there are changes, you need to upload the files again)
+
+![](https://support.optisigns.com/hc/article_attachments/43351529194259)
+
+2) Use Excel for Web (online) (pros: **you can make changes to the Excel file and screens will update automatically**, cons: need internet connection to display)
+
+This article will walk you through how to set up option 2:
+
+Upload your Excel to OneDrive and changes to your Excel can be automatically updated on your screens.
+
+![excel spreadsheet example](https://support.optisigns.com/hc/article_attachments/4542287976595)
+
+If this is your first time using OptiSigns, you can [read here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv) to get set up.
+
+Otherwise, let's dive in.
+
 ## **1) Create and prepare your Excel**
 
 First, we need to make sure your spreadsheet will fit on a single page. To do this, go to the **Page Layout**tab, then locate the **Scale to Fit**area. Here, for the **Width**, keep it to **1 page**, then set **Height**to **however large your spreadsheet is**.

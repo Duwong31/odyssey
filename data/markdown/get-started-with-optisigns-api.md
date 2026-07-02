@@ -1,3 +1,8 @@
+The easiest way to get started with the development is to use the provided web-based GraphQL IDE.  You can access it from here.  
+<https://graphql-gateway.optisigns.com/graphql>
+
+You also will need API key to provide authorization to your account. You can learn how to get your API key from [here](https://support.optisigns.com/hc/en-us/articles/4414563797139-Generate-Manage-OptiSigns-API-Key).
+
 #### **Query and Mutation**
 
 GraphQL provides two ways than you can interact with your data. Query is used to read or fetch data from the server. Mutation is used to modify or post data to the server.

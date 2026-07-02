@@ -1,3 +1,5 @@
+![5(2).png](https://support.optisigns.com/hc/article_attachments/44668581927443)
+
 ### This guide will walk you through setting up the OptiKiosk 10 Countertop Digital Signage Kiosk and getting started with OptiSigns.
 
 * [What’s in the Box](#WhatintheBox)

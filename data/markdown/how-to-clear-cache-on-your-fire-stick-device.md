@@ -1,3 +1,7 @@
+When the OptiSigns stops working correctly, one of the most common causes is corrupted data. In some cases, OptiSigns may be slow down and doesn't perform well due to a cache that has become too large. In these cases, the solution is to clear the cache.
+
+Let's begin,
+
 ## **How to clear the cache on your Fire Stick device**
 
 To clean the cache on your Fire Stick, go to Settings > Applications > Manage Installed Applications. Then select OptiSigns app, and select Clear cache.

@@ -1,3 +1,8 @@
+|  |
+| --- |
+| **NOTE** |
+| In order to use Instagram on OptiSigns, you cannot use any Personal Accounts. They must be Business Accounts. This is a policy of Meta. |
+
 ### With Instagram Business/Creator account you can:
 
 * Display post from your profiles

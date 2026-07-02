@@ -1,3 +1,7 @@
+Sometimes, videos won't run smoothly on your Raspberry Pi. Adjusting the GPU memory on your Raspberry Pi can help solve this issue.
+
+In this guide, we'll walk you through how to adjust the GPU memory on your Raspberry Pi.
+
 ## Let's jump in and get started:
 
 1. Open the terminal on the Raspberry Pi.

@@ -1,3 +1,17 @@
+Efficiently managing digital signage across multiple devices is crucial for businesses to ensure smooth operations and consistent updates. OptiSigns, in conjunction with a Mobile Device Management (MDM) system, offers a streamlined process for mass enrolling your devices. This guide will walk you through the steps to distribute and manage OptiSigns digital signage software using a Jamf MDM system on Apple devices.
+
+---
+
+In this article:
+
+[Requirements](#0)
+
+[Step 1: Load OptiSigns App Inside Jamf MDM](#1)
+
+[Step 2: OptiSigns App Enrollment with Jamf Pro MDM](#2)
+
+[Step 3: Deployment](#3)
+
 ## Requirements
 
 To proceed with this guide, please ensure that you have:

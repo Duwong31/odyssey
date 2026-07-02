@@ -1,3 +1,10 @@
+[Google Trends](https://trends.google.com/trends/) show search, interest trend for certain keywords, topic, it is a good way to create interesting, engaging content for your viewers.  
+This article will guide you through how to create and use Google Trends app.
+
+Below is an example on how it looks:
+
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/360078360053)
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

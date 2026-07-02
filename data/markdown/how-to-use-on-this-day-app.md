@@ -1,3 +1,9 @@
+On this day is a small trivia app getting highlights from Wikipedia's database of what happens on this date. Usually it's birthday or some holiday events.
+
+Here's how it look.  
+\* Not all event has pictures  
+![mceclip1.png](https://support.optisigns.com/hc/article_attachments/1500014509322)
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

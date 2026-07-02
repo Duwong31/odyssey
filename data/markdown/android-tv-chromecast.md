@@ -1,3 +1,7 @@
+In this guide, we will walk you through end to end process to install OptiSigns Digital Signage App on your Android TV and assign a playlist to it.
+
+---
+
 ## **Here are the high-level steps:**
 
 1) **Download** & **Set** **up** OptiSigns Digital Signage App on your Android TV.  

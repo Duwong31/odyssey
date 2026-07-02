@@ -1,3 +1,17 @@
+* [Enabling Unknown Source Downloads](#ManagingPermissions)
+* [Via External Device](#ExternalDevice)
+  + [Step 1: Download OptiSigns APK and Put on External Storage Drive](#Storage)
+  + [Step 2: Attach External Storage to Device and Run APKInstaller](#Attach)
+* [Via Web Browser](#WebBrowser)
+  + [Download OptiSigns APK and Run APKInstaller](#Download)
+
+|  |
+| --- |
+| **NOTE** |
+| We **strongly recommend** installing the [OptiSigns app](https://play.google.com/store/apps/details?id=com.optisigns.playe1&hl=en_US) via the Google Play Store for most Android devices. This is because Google Play will automatically keep your app up to date with new versions and releases.  This method is for devices which, for whatever reason, **do not have access to the Google Play store**. Typically, these include Android-enabled kiosks and certain special purpose AOSP devices. |
+
+---
+
 ## Enabling Unknown Source Downloads
 
 Newer versions of Android will need you to allow **Unknown Source** downloads in order to successfully install the OptiSigns app. In this case, you know the source - it's us! - but your Android device may not recognize it. This will not be needed on every Android device, but it's best to do it just to be safe.

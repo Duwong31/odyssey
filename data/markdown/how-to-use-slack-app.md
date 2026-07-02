@@ -1,3 +1,13 @@
+To use Slack app with any 3rd party app like OptiSigns you will need:
+
+* Create a Slack workspace. See how to [here](https://slack.com/intl/en-vn/help/articles/206845317-Create-a-Slack-workspace).
+
+After that, you ready to use it with OptiSigns.
+
+Chat log view screenshot is below, you can view a live example [here](https://social-player.optisigns.com/slack/?asset_id=kD84rTsZzScadRTmj):
+
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/4409649423635)
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).

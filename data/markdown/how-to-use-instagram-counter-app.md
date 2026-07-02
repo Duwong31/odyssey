@@ -1,3 +1,15 @@
+|  |
+| --- |
+| **NOTE** |
+| In order to use Instagram on OptiSigns, you cannot use any Personal Accounts. They must be Business Accounts. This is a policy of Meta. |
+
+This article will guide you through how to create and use Instagram Counter app.  
+The counter will keep track of # of followers for an Instagram profile. Data is refreshed every 1h.
+
+The below is an example of what to expect using this app.
+
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/360067716474)
+
 ## **Let's jump in and get started:**
 
 First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
