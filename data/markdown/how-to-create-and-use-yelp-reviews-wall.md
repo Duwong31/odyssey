@@ -1,0 +1,27 @@
+## **Let's jump in and get started:**
+
+First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
+
+Then log on to our portal: <http://app.optisigns.com/>
+
+Go to Files/Assets, Click on "App".
+
+![](https://support.optisigns.com/hc/article_attachments/26482821086483)
+
+Click Yelp app:
+
+![mceclip1.png](https://support.optisigns.com/hc/article_attachments/360051704533)
+
+Enter your Yelp Reviews wall information:
+
+![mceclip2.png](https://support.optisigns.com/hc/article_attachments/360051704633)
+
+* Name: Name of your Yelp Reviews Wall, this is the name of the wall in your asset list. It will **not** be displayed on your screens.
+* Yelp URL: Go you yelp.com find your business and copy the URL. For example: <https://www.yelp.com/biz/grinder-s-coffee-bar-houston>
+* Rating: You can choose to only show 5 stars rating, 4+ stars, 3+, or Any Ratings.
+* Theme: Select Light or Dark Theme.
+* Speed: Select how fast you want the wall to scroll or switch between Yelp Reviews posts.
+* QR Code: Choose where you want to take your user then they scan the QR code, default action is to open your business in Yelp app on their phone. You can configure it to be anything, from opening your website to fill out orders, survey forms, etc. More information on how to [create your own QR Code here.](https://support.optisigns.com/hc/en-us/articles/360039264133)
+
+Click Save.  
+After Saving, you can Preview the wall. It may take several seconds for the app to fetch posts and prepare your wall, so please be patient.

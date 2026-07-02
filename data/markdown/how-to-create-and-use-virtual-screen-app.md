@@ -1,0 +1,25 @@
+## **Let's jump in and get started:**
+
+First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
+
+Then log on to our portal: <http://app.optisigns.com/>
+
+Go to Files/Assets, Click on "App" and add Virtual Screen on your Account.
+
+![Virtual_Screen_1.png](https://support.optisigns.com/hc/article_attachments/360091213814)
+
+Click Virtual Screen:
+
+![Virtual_Screen_2.png](https://support.optisigns.com/hc/article_attachments/360093364473)
+
+Enter your Virtual Screen information:
+
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/360091395854)
+
+* Name: Name of your Virtual Screen, this is the name of the Virtual Screen in your asset list. It will **not** be displayed on your screens.
+* Screen: Pick the screen you want to make as Virtual Screen
+* ShareType: URL link or Embed options. The sharing method you want to share out.
+  + URL is useful if you want employees to click and view it, they can leave it on their iPad for example, and still can work on their laptop.
+  + Embed is useful if you want to embed in your company internal portals.
+
+Click Save.

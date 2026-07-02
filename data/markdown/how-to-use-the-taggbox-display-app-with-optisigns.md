@@ -1,0 +1,27 @@
+## **Let's jump in and get started:**
+
+First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
+
+Got to [Taggbox.com](https://taggbox.com/) on your browser, open **My Walls**,  
+Copy the **Display Link** from your wall.
+
+![mceclip2.png](https://support.optisigns.com/hc/article_attachments/1500014464321)
+
+Then log on to our portal: <http://app.optisigns.com/>
+
+Go to Files/Assets, Click on "App", Click "Taggbox Display"
+
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/1500014464161)
+
+Enter your Taggbox Display Wall information:
+
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/1500014829161)
+
+* Name: Give your Taggbox Display a name. This is for displaying in your asset list only.
+* URL: Paste the link to your Taggbox Display wall display link here.
+* Update Interval: default is 10 minutes. This mean the app will refresh the link every 10 mins for any changes in your wall. You can also input an interval here on how often you want to refresh the content. **Note**: 0 means it will only check when it loads the first time
+
+Click Save.  
+After Saving, you can Preview the wall to verify.
+
+Taggbox has a [Free plan](https://taggbox.com/price/widget-price/) for up to a single feed, and allows video to display across your OptiSigns digital signage.

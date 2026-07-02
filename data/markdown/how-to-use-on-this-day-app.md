@@ -1,0 +1,25 @@
+## **Let's jump in and get started:**
+
+First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
+
+Then log on to our portal: <http://app.optisigns.com/>
+
+Go to Files/Assets, Click on "App" and add On This Day on your Account.
+
+![](https://support.optisigns.com/hc/article_attachments/26483772551955)
+
+Click On This Day:
+
+![mceclip2.png](https://support.optisigns.com/hc/article_attachments/1500014812621)
+
+Enter your On This Day app information:
+
+![mceclip3.png](https://support.optisigns.com/hc/article_attachments/1500014813721)
+
+* Name: Name of your On This Day wall app, this is the name of the wall in your asset list. It will **not** be displayed on your screens.
+* Display Mode: Select **Kiosk, Social Wall, or Timeline** You can click Preview button to see how they look.
+* Theme: Select Light or Dark Theme.
+* Font Size: Set the font size for the On This Day app.
+
+Click Save.  
+After Saving, you can Preview the wall. It may take several seconds for the app to fetch posts and prepare your wall, so please be patient.

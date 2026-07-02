@@ -1,0 +1,27 @@
+## **Let's jump in and get started:**
+
+First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
+
+Then log on to our portal: [https://app.optisigns.com/](http://app.optisigns.com/)
+
+Go to Files/Assets, Click on "App" and add MRSS feeds on your Account.
+
+![mceclip0.png](https://support.optisigns.com/hc/article_attachments/4409441694995)
+
+Click MRSS app:
+
+![mceclip1.png](https://support.optisigns.com/hc/article_attachments/4409441699219)
+
+Enter your MRSS feed information:
+
+![mceclip2.png](https://support.optisigns.com/hc/article_attachments/4409448790035)
+
+* Name: Name of your MRSS Feed app, this is the name of the wall in your asset list. It will **not** be displayed on your screens.
+* MRSS Feed URL: an MRSS feed format URL such as: <https://rss.nytimes.com/services/xml/rss/nyt/World.xml>
+* Transition Effect: Transition effect between your items.
+* Transition Speed: How fast you want your transitions to animate.
+* Duration for Image: How long each images should show on your screen, default is 10 seconds.
+* Max Video Duration: Default is 0, which means the app will play each video till the end. You can set it to some other values to prevent too long videos. For example if you set this value to 60 seconds. If a video is longer than 60s, it will get cut off at 60s to play next item. If a video is less than 60s, it will play the duration of the video. This option would be applied to YouTube and Vimeo URLs as well.
+
+Click Save.  
+Depend on how many items in your MRSS Feed, **it may take a moment** to fetch the MRSS items and prepare your feed, so please be patient.

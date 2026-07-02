@@ -1,0 +1,1 @@
+#### For more information on weather apps, see our article on [how to use weather apps in OptiSigns](https://support.optisigns.com/hc/en-us/articles/360017964153-How-to-Use-Weather-Apps-in-OptiSigns).
