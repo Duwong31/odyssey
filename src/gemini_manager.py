@@ -15,12 +15,21 @@ logging.basicConfig(
 logger = logging.getLogger("gemini_manager")
 
 # --- Chunking strategy: AUTO ---
+# No chunking_config set -> let Gemini decide (equivalent to 'auto' 
+# in OpenAI Vector Store). Google does not publicly disclose the 
+# exact default chunking formula, so the chunk count logged below 
+# is an ESTIMATE based on reference sizes (200 tokens/chunk, overlap 20).
 ASSUMED_AVG_TOKENS_PER_CHUNK = 200
 ASSUMED_AVG_OVERLAP_TOKENS = 20
 
 MAX_RETRIES = 3
-RETRY_BACKOFF_SECONDS = 5  # increases after each retry
+RETRY_BACKOFF_SECONDS = 5  # Increases after each retry
 
+# Base64 embedded images like ![](data:image/png;base64,....) provide 
+# no value for semantic search (embeddings do not "understand" base64), 
+# but they can be extremely long (hundreds of thousands of characters) 
+# and have caused mid-upload errors. We strip them before uploading, 
+# keeping only the actual text.
 _BASE64_IMAGE_RE = re.compile(
     r"!\[[^\]]*\]\(data:image/[^;]+;base64,[A-Za-z0-9+/=]+\)"
 )
@@ -44,11 +53,21 @@ class GeminiManager:
         return self.store
 
     def get_store(self, store_name: str):
-        """Load an existing store"""
+        """Reload a previously created store (used for resuming, does not create a new one)."""
         self.store = self.client.file_search_stores.get(name=store_name)
         return self.store
 
     def get_content_hash_map(self) -> dict:
+        """
+        Reads all existing documents in the store and returns a map:
+            { slug (display_name without .md): {"doc_name": ..., "hash": ...} }
+        The hash is read from custom_metadata (key='content_hash') written during
+        the previous upload job. This serves as a "manifest" for delta detection —
+        no separate local file storage is needed, which is ideal for environments 
+        like Render Cron Jobs that lack persistent disks.
+        Documents without a content_hash (e.g., manual uploads) will have 
+        hash=None and will be treated as needing an update in the next run.
+        """
         result = {}
         for doc in self.client.file_search_stores.documents.list(parent=self.store.name):
             if not doc.display_name:
@@ -66,12 +85,17 @@ class GeminiManager:
         return result
 
     def delete_document(self, doc_name: str):
-        self.client.file_search_stores.documents.delete(name=doc_name)
+        # force=True is mandatory: Gemini refuses to delete documents that 
+        # are already indexed (have chunks/embeddings) without this flag, 
+        # throwing: "400 FAILED_PRECONDITION: Cannot delete non-empty Document".
+        self.client.file_search_stores.documents.delete(
+            name=doc_name, config={"force": True}
+        )
 
     def upsert_document(self, slug: str, cleaned_text: str, content_hash: str, article_id=None):
         """
-        Upload 1 document, plus content_hash + article_id in custom_metadata
-        in order to compare with delta. Retry when encountering errors.
+        Uploads 1 document, attaching content_hash + article_id to custom_metadata 
+        to serve as the basis for delta comparison in future runs. Retries on transient errors.
         """
         last_error = None
         content_bytes = cleaned_text.encode("utf-8")
@@ -115,7 +139,9 @@ class GeminiManager:
 
     def _get_already_uploaded_names(self) -> set:
         """
-        Skip files that are already uploaded
+        Queries the store directly to see which files (by display_name) are already present.
+        Used for resuming: skips successfully uploaded files from previous runs
+        without needing a separate progress file.
         """
         names = set()
         for doc in self.client.file_search_stores.documents.list(parent=self.store.name):
@@ -140,15 +166,15 @@ class GeminiManager:
 
     def _upload_one(self, path: Path, cleaned_text: str):
         """
-        Upload cleaned content (not original file) via BytesIO,
-        retry when encountering errors (network/timeout/400 errors due to content).
+        Uploads CLEANED content (not the original file) via BytesIO.
+        Retries on transient errors (network/timeout/400 errors due to content).
         """
         last_error = None
         content_bytes = cleaned_text.encode("utf-8")
 
         for attempt in range(1, MAX_RETRIES + 1):
             try:
-                # Re-create buffer for each attempt as the stream is consumed after the first read
+                # Create a new buffer for each attempt because the stream is consumed after the first read
                 buf = io.BytesIO(content_bytes) 
                 operation = self.client.file_search_stores.upload_to_file_search_store(
                     file=buf,
@@ -189,8 +215,8 @@ class GeminiManager:
         already_uploaded = self._get_already_uploaded_names()
         if already_uploaded:
             logger.info(
-                f"Store already has {len(already_uploaded)} pre-existing files -> skipping, "
-                f"only uploading missing files."
+                f"Store already contains {len(already_uploaded)} files -> skipping, "
+                f"uploading missing files only."
             )
 
         uploaded = []
@@ -200,7 +226,7 @@ class GeminiManager:
 
         for path in paths:
             if path.name in already_uploaded:
-                continue  # resume logic
+                continue  # Resume: file already exists in store
 
             raw_text = path.read_text(encoding="utf-8", errors="ignore")
             cleaned_text = _strip_base64_images(raw_text)
@@ -221,7 +247,7 @@ class GeminiManager:
             except Exception as e:
                 logger.error(f"  -> FAILED after {MAX_RETRIES} attempts: {path.name} | {e}")
                 failed_files.append(path.name)
-                continue  # do not stop the entire job, continue to the next file
+                continue  # Don't stop the whole job, proceed to the next file
 
             total_bytes += doc.size_bytes or 0
             total_estimated_chunks += est_chunks
@@ -236,9 +262,9 @@ class GeminiManager:
 
         logger.info("=" * 60)
         logger.info(
-            f"DONE — {len(uploaded)} files uploaded in this session "
-            f"(+{len(already_uploaded)} pre-existing), "
-            f"~{total_estimated_chunks} chunks embedded (estimated), "
+            f"DONE — {len(uploaded)} files uploaded this session "
+            f"(+{len(already_uploaded)} existing), "
+            f"~{total_estimated_chunks} chunks embedded this session (estimated), "
             f"{total_bytes} bytes"
         )
         if failed_files:
