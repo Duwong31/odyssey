@@ -161,17 +161,11 @@ expression equivalent to once daily.
 
 ##  Daily job logs
 
-<!-- TODO: replace with your actual deployment logs link -->
 🔗 [Daily job run logs — Railway](/src/assets/logs_result.png)
 
-> If your logs require login to view, attach a text/screenshot export of
-> the latest `DELTA SUMMARY` run as an artifact instead, so reviewers
-> without access can still verify it.
 
 ## Screenshot: assistant answering a sample question
 
-<!-- TODO: replace with an actual screenshot showing test_assistant.py
-     answering a real question, citing Article URLs from the docs -->
 ![OptiBot sample answer](/src/assets/assistant_answer.png)
 
 *Example: asking `test_assistant.py` "How do I add a YouTube video?" and
