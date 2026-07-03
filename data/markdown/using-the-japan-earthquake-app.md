@@ -2,7 +2,7 @@
 * [Creating a Japan Earthquake App](#CreateanApp)
 * [Deploying a Japan Earthquake App](#Deploying)
 
-If you're in Japan, it can be helpful to be alerted of earthquakes so you'll know to be prepared. Our new Japan Earthquake app pulls the latest data from the Japan Meteorological Agency (JMA) and gives you the latest alerts directly to your screens.
+If you're in Japan, it can be helpful to be informed of earthquakes so you'll know to be prepared. Our new Japan Earthquake app pulls the latest data from the Japan Meteorological Agency (JMA) and gives you the latest information directly to your screens. It displays JMA-issued information about earthquakes which have already occurred.
 
 Here's how to set it up.
 
@@ -29,7 +29,7 @@ Find and click on **地震情報 / Japan Earthquake**.
 
 ![](https://support.optisigns.com/hc/article_attachments/53095667606419)
 
-Enter the details for your Earthquake alerts:
+Enter the details for your Earthquake app:
 
 ![](https://support.optisigns.com/hc/article_attachments/53095698128787)
 
@@ -39,10 +39,10 @@ Enter the details for your Earthquake alerts:
 * **Language** - Allows you to choose the languages you want to be displayed. Bilingual will be in English and Japanese.
 * **Layout** - Lets you change your layout. Different options will be reflected on the Preview panel on the right of your screen.
 * **Display Options**
-  + **History Window** - Shows how long the earthquake alert will show in your history.
+  + **History Window** - Shows how long the earthquake information will show in your history.
   + **Theme** - Change between light and dark themes for your display.
   + **Show Preparedness Tips** - Toggle to allow preparedness tips to display.
-  + **Refresh Interval** - How often the Earthquake Alert app will refresh measured in seconds. When used in a playlist, it will refresh each time it is loaded.
+  + **Refresh Interval** - How often the Earthquake app will refresh measured in seconds. When used in a playlist, it will refresh each time it is loaded.
 
 ---
 

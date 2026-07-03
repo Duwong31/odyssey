@@ -10,9 +10,15 @@ class MarkdownConverter:
         """
         soup = BeautifulSoup(html, "html.parser")
 
-        # Remove scripts & styles if any
+        # Remove scripts & styles
         for tag in soup(["script", "style"]):
             tag.decompose()
+
+        # Remove embedded base64 images
+        for img in soup.find_all("img"):
+            src = img.get("src", "")
+            if src.startswith("data:image"):
+                img.decompose()
 
         clean_html = str(soup)
 
@@ -25,7 +31,6 @@ class MarkdownConverter:
 
         return markdown
     
-
     def clean_markdown(self, markdown: str) -> str:
         """
         Clean markdown while preserving article content.

@@ -23,6 +23,11 @@ def main():
 
             markdown = converter.convert(body)
 
+            """ skip empty articles """
+            if not markdown.strip():
+                print(f"Skip empty article: {title}")
+                continue
+
             filename = slugify(title)
 
             writer.save(filename, markdown)
