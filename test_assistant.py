@@ -1,5 +1,3 @@
-
-Test assistant · PY
 import os
 import sys
  
